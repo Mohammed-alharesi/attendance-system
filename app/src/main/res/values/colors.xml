@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#013FE1</color>
+    <color name="purple_500">#193B95</color>
+    <color name="purple_700">#1A3375</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+
+    // active dots
+    <color name="white">#FFFFFFFF</color>
+
+    // inactive dots
+    <color name="blue_light_one">#00AFFA</color>
+    <color name="blue_light_two">#00AFFA</color>
+    <color name="blue_light_three">#00AFFA</color>
+
+    <array name="active">
+        <item>@color/white</item>
+        <item>@color/white</item>
+        <item>@color/white</item>
+    </array>
+
+    <array name="inactive">
+        <item>@color/blue_light_one</item>
+        <item>@color/blue_light_two</item>
+        <item>@color/blue_light_three</item>
+    </array>
+
+<!--    levels colors-->
+    <color name="lvlOne">#92C6BB</color>
+    <color name="lvlTwo">#153F71</color>
+    <color name="lvlThree">#774395</color>
+    <color name="lvlFour">#E1972C</color>
+
+<!--    names colors -->
+    <color name="namesGrayBg">#ECECEC</color>
+    <color name="present_green">#1A59FF00</color>
+    <color name="absent_red">#1AFF0000</color>
+
+
+    <color name="red">#FF0000</color>
+
+</resources>

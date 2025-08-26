@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="horizontal"
+    android:id="@+id/lecture_screen_students_names_model"
+    android:layout_height="40dp">
+
+    <TextView
+        android:id="@+id/lecture_screen_students_names_model_number"
+        android:layout_width="40dp"
+        android:layout_height="match_parent"
+        android:text="1"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:textColor="@color/lvlThree"
+        android:textStyle="bold"/>
+
+    <View
+        android:id="@+id/lecture_screen_students_names_model_view1"
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/lvlThree"/>
+
+    <TextView
+        android:id="@+id/lecture_screen_students_names_model_name"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="Yousef Hasan Mohammed Ali Alamir"
+        android:gravity="center|left"
+        android:paddingStart="5dp"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+    <View
+        android:id="@+id/lecture_screen_students_names_model_view2"
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/lvlThree"/>
+
+    <RadioGroup
+        android:layout_width="80dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/lecture_screen_students_names_model_present_radio"
+            android:layout_width="40dp"
+            android:background="@color/present_green"
+            android:layout_height="wrap_content"
+            android:textColor="@color/lvlThree" />
+
+        <RadioButton
+            android:id="@+id/lecture_screen_students_names_model_absent_radio"
+            android:layout_width="40dp"
+            android:background="@color/absent_red"
+            android:layout_height="wrap_content"
+            android:textColor="@color/lvlThree" />
+
+    </RadioGroup>
+
+
+</LinearLayout>
